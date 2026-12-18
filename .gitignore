@@ -1,0 +1,21 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Data, Models & Temporary Artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+_tmp_*
+.DS_Store
+Thumbs.db
+
+# Secrets (هرگز کلیدهای API را در Git پوش نکنید!)
+.env
+kaggle.json
